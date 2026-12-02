@@ -45,4 +45,4 @@ sed -i \
     "${DOCKERFILE}"
 
 echo "Relay client ${version} pinned in ${DOCKERFILE}."
-echo "Next: raise the version in sealed-print-relay/config.yaml and add a CHANGELOG entry."
+echo "Next: scripts/bump-version.sh \"Relay client ${version}.\" (raises the app version, adds a CHANGELOG entry)"

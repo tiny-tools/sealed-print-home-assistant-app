@@ -5,9 +5,9 @@ FROM ${BUILD_FROM}
 
 # Relay client release, pinned by SHA-256 (scripts/update-relay.sh takes them from the signed release manifest).
 # It comes from the downloads of the Sealed Print server, like every relay client update.
-ARG RELAY_VERSION=1.0.0-rc.73
-ARG RELAY_SHA256_AMD64=687279afbae33ebd7e1474fa70272b28abcde9c6dfabbc106effb4f14e52fe49
-ARG RELAY_SHA256_ARM64=7451cb054ef8de7569667fd6ec517276e173f008f9f1f82786b17b981c04bf17
+ARG RELAY_VERSION=1.0.0-rc.76
+ARG RELAY_SHA256_AMD64=0b89d4e26597093b9f7ecd8fb679c40f443b6d6bd132270e04dd3a0d84b503bf
+ARG RELAY_SHA256_ARM64=bf665c8e6e5c646e3a9ff699aac46c8f54e3d64405a60bbd25400d1170e99b86
 ARG RELAY_DOWNLOAD_URL=https://www.sealedprint.com/downloads/relay
 
 ARG TARGETARCH

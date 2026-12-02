@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/apps/configuration
 name: Sealed Print Relay
-version: "0.1.0"
+version: "0.1.1"
 slug: sealed_print_relay
 description: >-
   Print from anywhere to the printers in your network. Connects them to Sealed Print as destinations,
