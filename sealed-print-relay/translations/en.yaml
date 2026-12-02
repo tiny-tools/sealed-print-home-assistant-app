@@ -1,0 +1,16 @@
+configuration:
+  printers:
+    name: Printers
+    description: >-
+      Network printers that Sealed Print may print to: a name (how the printer appears in Sealed Print) and its
+      IPP address, for example ipp://192.168.1.20/ipp/print.
+  cups_url:
+    name: CUPS server
+    description: >-
+      Optional: share all queues of a CUPS server instead of the list above, for example ipp://192.168.1.10:631.
+  name:
+    name: Computer name
+    description: How this Home Assistant appears under Computers in Sealed Print. Default "Home Assistant".
+  server:
+    name: Server
+    description: Optional, only for another Sealed Print server. Default https://www.sealedprint.com.

@@ -1,0 +1,17 @@
+configuration:
+  printers:
+    name: Impresoras
+    description: >-
+      Impresoras de red en las que Sealed Print puede imprimir: un nombre (así aparece la impresora en Sealed Print)
+      y su dirección IPP, por ejemplo ipp://192.168.1.20/ipp/print.
+  cups_url:
+    name: Servidor CUPS
+    description: >-
+      Opcional: compartir todas las colas de un servidor CUPS en lugar de la lista anterior, por ejemplo
+      ipp://192.168.1.10:631.
+  name:
+    name: Nombre del ordenador
+    description: Cómo aparece este Home Assistant en Ordenadores en Sealed Print. Por defecto «Home Assistant».
+  server:
+    name: Servidor
+    description: Opcional, solo para otro servidor de Sealed Print. Por defecto https://www.sealedprint.com.

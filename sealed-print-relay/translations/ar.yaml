@@ -1,0 +1,16 @@
+configuration:
+  printers:
+    name: الطابعات
+    description: >-
+      طابعات الشبكة التي يمكن لـ Sealed Print الطباعة عليها: اسم (هكذا تظهر الطابعة في Sealed Print) وعنوان IPP الخاص
+      بها، مثل ipp://192.168.1.20/ipp/print.
+  cups_url:
+    name: خادم CUPS
+    description: >-
+      اختياري: مشاركة جميع قوائم انتظار خادم CUPS بدلًا من القائمة أعلاه، مثل ipp://192.168.1.10:631.
+  name:
+    name: اسم الكمبيوتر
+    description: الاسم الذي يظهر به Home Assistant هذا ضمن أجهزة الكمبيوتر في Sealed Print. الافتراضي "Home Assistant".
+  server:
+    name: الخادم
+    description: اختياري، فقط لخادم Sealed Print آخر. الافتراضي https://www.sealedprint.com.

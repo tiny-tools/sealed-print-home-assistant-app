@@ -1,0 +1,26 @@
+# https://developers.home-assistant.io/docs/apps/configuration
+name: Sealed Print Relay
+version: "0.1.0"
+slug: sealed_print_relay
+description: >-
+  Print from anywhere to the printers in your network. Connects them to Sealed Print as destinations,
+  outbound only.
+url: "https://github.com/tiny-tools/sealed-print-home-assistant-app/tree/main/sealed-print-relay"
+arch:
+  - aarch64
+  - amd64
+init: false
+ingress: true
+ingress_port: 47315
+panel_icon: mdi:printer-outline
+panel_title: Sealed Print
+options:
+  printers: []
+schema:
+  printers:
+    - name: "match(^[^,=]+$)"
+      url: "match(^ipps?://.+$)"
+  cups_url: "match(^ipps?://.+$)?"
+  name: "str(1,200)?"
+  server: "url?"
+image: "ghcr.io/tiny-tools/sealed-print-relay"

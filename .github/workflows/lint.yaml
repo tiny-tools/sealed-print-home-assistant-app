@@ -1,0 +1,27 @@
+name: Lint
+
+# Mirrored from the Sealed Print repository (integrations/home-assistant-app); change it there.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint the app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Home Assistant app linter
+        uses: frenck/action-addon-linter@v2.21
+        with:
+          path: "./sealed-print-relay"
+
+      - name: ShellCheck
+        run: shellcheck --shell=bash sealed-print-relay/rootfs/etc/services.d/sealed-print-relay/* scripts/*.sh

@@ -1,0 +1,52 @@
+#!/usr/bin/with-contenv bashio
+# shellcheck shell=bash
+# ==============================================================================
+# Starts the Sealed Print relay client with the options of the app
+# ==============================================================================
+
+# Connections, the installation ID and the code while connecting live in the app's persistent storage
+export SEALEDPRINT_RELAY_HOME=/data
+export SEALEDPRINT_CONTAINER=home-assistant
+# Updates come with new app versions
+export SEALEDPRINT_AUTO_UPDATE=off
+# Status page for Ingress: only the Supervisor's Ingress proxy may connect
+export SEALEDPRINT_STATUS_HOST=0.0.0.0
+export SEALEDPRINT_STATUS_PORT=47315
+export SEALEDPRINT_STATUS_PROXY=172.30.32.2
+
+if bashio::config.has_value 'server'; then
+    SEALEDPRINT_CLOUD_URL="$(bashio::config 'server')"
+    export SEALEDPRINT_CLOUD_URL
+fi
+if bashio::config.has_value 'name'; then
+    SEALEDPRINT_RELAY_NAME="$(bashio::config 'name')"
+    export SEALEDPRINT_RELAY_NAME
+else
+    export SEALEDPRINT_RELAY_NAME="Home Assistant"
+fi
+
+printers=()
+for index in $(bashio::config 'printers|keys'); do
+    printers+=("$(bashio::config "printers[${index}].name")=$(bashio::config "printers[${index}].url")")
+done
+
+if bashio::config.has_value 'cups_url'; then
+    export SEALEDPRINT_PRINTER_BACKEND=cups
+    SEALEDPRINT_CUPS_URL="$(bashio::config 'cups_url')"
+    export SEALEDPRINT_CUPS_URL
+    if [[ ${#printers[@]} -gt 0 ]]; then
+        bashio::log.warning "A CUPS server is configured, so the printers listed under 'printers' are ignored."
+    fi
+    bashio::log.info "Sharing the printers of the CUPS server ${SEALEDPRINT_CUPS_URL}"
+else
+    export SEALEDPRINT_PRINTER_BACKEND=ipp
+    SEALEDPRINT_PRINTERS="$(printf '%s\n' "${printers[@]}")"
+    export SEALEDPRINT_PRINTERS
+    if [[ ${#printers[@]} -eq 0 ]]; then
+        bashio::log.warning "No printers configured yet. Add them on the Configuration tab of the app."
+    else
+        bashio::log.info "Sharing ${#printers[@]} printer(s)"
+    fi
+fi
+
+exec /usr/bin/sealedprint-relay run

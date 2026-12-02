@@ -1,0 +1,17 @@
+configuration:
+  printers:
+    name: Drucker
+    description: >-
+      Netzwerkdrucker, auf die Sealed Print drucken darf: ein Name (so erscheint der Drucker in Sealed Print) und
+      seine IPP-Adresse, zum Beispiel ipp://192.168.1.20/ipp/print.
+  cups_url:
+    name: CUPS-Server
+    description: >-
+      Optional: statt der Liste oben alle Warteschlangen eines CUPS-Servers freigeben, zum Beispiel
+      ipp://192.168.1.10:631.
+  name:
+    name: Computername
+    description: So erscheint dieses Home Assistant unter Computer in Sealed Print. Standard „Home Assistant“.
+  server:
+    name: Server
+    description: Optional, nur für einen anderen Sealed-Print-Server. Standard https://www.sealedprint.com.

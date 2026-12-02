@@ -1,0 +1,16 @@
+configuration:
+  printers:
+    name: Принтеры
+    description: >-
+      Сетевые принтеры, на которых может печатать Sealed Print: имя (так принтер отображается в Sealed Print) и его
+      IPP-адрес, например ipp://192.168.1.20/ipp/print.
+  cups_url:
+    name: Сервер CUPS
+    description: >-
+      Необязательно: вместо списка выше предоставить все очереди сервера CUPS, например ipp://192.168.1.10:631.
+  name:
+    name: Имя компьютера
+    description: Под этим именем Home Assistant отображается в разделе «Компьютеры» в Sealed Print. По умолчанию «Home Assistant».
+  server:
+    name: Сервер
+    description: Необязательно, только для другого сервера Sealed Print. По умолчанию https://www.sealedprint.com.

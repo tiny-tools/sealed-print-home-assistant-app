@@ -1,0 +1,16 @@
+configuration:
+  printers:
+    name: Принтери
+    description: >-
+      Мережеві принтери, на яких може друкувати Sealed Print: назва (так принтер відображається в Sealed Print) та
+      його IPP-адреса, наприклад ipp://192.168.1.20/ipp/print.
+  cups_url:
+    name: Сервер CUPS
+    description: >-
+      Необов'язково: замість списку вище надати всі черги сервера CUPS, наприклад ipp://192.168.1.10:631.
+  name:
+    name: Назва комп’ютера
+    description: Під цією назвою Home Assistant відображається в розділі «Комп’ютери» в Sealed Print. Типово «Home Assistant».
+  server:
+    name: Сервер
+    description: Необов'язково, лише для іншого сервера Sealed Print. Типово https://www.sealedprint.com.

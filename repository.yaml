@@ -1,0 +1,5 @@
+# Home Assistant app repository of Sealed Print
+# https://developers.home-assistant.io/docs/apps/repository
+name: Sealed Print
+url: "https://github.com/tiny-tools/sealed-print-home-assistant-app"
+maintainer: Tiny Tools Microservices GmbH <team@tinytools.io>
