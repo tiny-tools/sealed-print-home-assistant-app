@@ -47,6 +47,10 @@ Build the image locally:
 docker build -t sealed-print-relay sealed-print-relay
 ```
 
+## Maintainer
+
+Tiny Tools Microservices GmbH, [team@tinytools.io](mailto:team@tinytools.io)
+
 ## License
 
 The packaging in this repository is licensed under MIT, see [LICENSE](LICENSE). The relay client that the image

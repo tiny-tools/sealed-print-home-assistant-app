@@ -33,6 +33,8 @@ HEALTHCHECK --interval=60s --timeout=10s --start-period=60s --retries=3 \
 
 LABEL \
     org.opencontainers.image.title="Home Assistant App: Sealed Print Relay" \
-    org.opencontainers.image.description="Connects the printers in your network to Sealed Print." \
+    org.opencontainers.image.description="Print server for Home Assistant: connects the printers in your network to Sealed Print." \
+    org.opencontainers.image.authors="Tiny Tools Microservices GmbH <team@tinytools.io>" \
+    org.opencontainers.image.vendor="Tiny Tools Microservices GmbH" \
     org.opencontainers.image.source="https://github.com/tiny-tools/sealed-print-home-assistant-app" \
     org.opencontainers.image.url="https://www.sealedprint.com"

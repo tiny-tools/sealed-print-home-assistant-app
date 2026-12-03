@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Maintainer in the image labels.
+
 ## 0.1.2
 
 - Store description and documentation: printing from Home Assistant automations.
