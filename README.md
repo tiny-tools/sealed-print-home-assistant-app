@@ -40,6 +40,12 @@ Build the image locally:
 docker build -t sealed-print-relay sealed-print-relay
 ```
 
+## License
+
+The packaging in this repository is licensed under MIT, see [LICENSE](LICENSE). The relay client that the image
+downloads is Sealed Print software and is used under the
+[Sealed Print terms of service](https://www.sealedprint.com/terms).
+
 [repository-badge]: https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg
 [repository-url]: https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Ftiny-tools%2Fsealed-print-home-assistant-app
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
