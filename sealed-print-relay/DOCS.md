@@ -43,6 +43,12 @@ From then on, jobs for these destinations print here. The app keeps the connecti
 After changing the options, restart the app. Printers you add appear under **Computers** in Sealed Print, where you
 share them.
 
+## Printing from Home Assistant automations
+
+Automations can print too: camera snapshots and PDF files through an API endpoint (`shell_command` with `curl`), and
+notification texts through an inbound email address. See
+[Print from Home Assistant](https://www.sealedprint.com/docs/print-from-home-assistant).
+
 ## Status page
 
 **Open Web UI** shows the status page of the relay client: the connected organizations, the shared printers, the

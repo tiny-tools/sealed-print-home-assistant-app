@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Store description and documentation: printing from Home Assistant automations.
+
 ## 0.1.1
 
 - Relay client 1.0.0-rc.76: status page works in the Home Assistant panel (live updates, buttons), computer name from the app options.

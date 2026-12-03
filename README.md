@@ -12,8 +12,15 @@ from anywhere.
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 
-Connects the printers in your network to Sealed Print as destinations. Computers, phones, email and other services
-print to them from anywhere. Outbound connections only: no open ports, no port forwarding, no VPN.
+Turns Home Assistant into a print server: connects the printers in your network to Sealed Print as destinations.
+Computers, phones, email and Home Assistant automations print to them from anywhere, a replacement for the
+discontinued Google Cloud Print. Outbound connections only: no open ports, no port forwarding, no VPN.
+
+- Network printers over IPP (IPP Everywhere) or the queues of a CUPS server, no printer drivers.
+- Runs on Home Assistant OS and supervised installations on amd64 and aarch64 (Raspberry Pi 4 and 5, Home Assistant
+  Green and Yellow).
+- Print from automations: camera snapshots, PDF files and notification texts
+  ([guide](https://www.sealedprint.com/docs/print-from-home-assistant)).
 
 ## Installation
 
